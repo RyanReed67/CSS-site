@@ -1,0 +1,126 @@
+body {
+    text-align: center;
+    background-color: #F0F4F4;
+}
+
+.top-container {
+    background-color: #A3D9DB;
+    padding: 50px;
+}
+
+h1 {
+    font-size: 48px;
+    color: #335C46;
+    font-family: "Kaushan Script", cursive;
+}
+
+.top-container {
+    font-size: 36px;
+    color: #335C46;
+    font-family: "soto-san", sans-serif;
+    flex-direction: column;
+}
+
+
+.waves-img {
+    width: 80%;
+    border-radius: 5%;
+    flex-direction: column;
+}
+
+.title-text {
+    padding: 50px;
+}
+
+.title-text, h2{
+    font-size: 28px;
+    color: #335c46;
+    font-family: "soto-san", sans-serif;
+    padding: 20px;
+}
+
+
+p {
+    line-height: 2;
+    display: block;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    font-size: 20px;
+    color: #333333;
+    font-family: "soto-san", sans-serif;
+}
+
+.headshot {
+    border-radius: 50%;
+    width: 150px;
+    height: 200px;
+    border: 5px solid #335C46;
+}
+
+.skills {
+    display: grid;
+    grid-template-columns:auto;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+h3 {
+    font-size: 24px;
+    color: #335C46;
+    font-family: "soto-san", sans-serif;
+    padding: 10px;
+}
+
+.skills-img {
+    width: 50%;
+    padding: 20px;
+}
+
+.button {
+    background-color: #A3D9DB;
+    color: #335C46;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 10px 2px;
+    cursor: pointer;
+    border-radius: 12px;
+    border: 2px solid #335C46;
+}
+
+/* Media Query for Mobile Devices */
+@media (max-width: 768px) {
+    .top-container {
+        padding: 30px 10px;
+    }
+
+    h1 {
+        font-size: 36px; /* Smaller heading for mobile */
+    }
+
+    .waves-img {
+        width: 100%; /* Make waves span the full width */
+    }
+
+    .skills {
+        grid-template-columns: 1fr; /* Stack everything in one single column */
+        text-align: center;
+    }
+
+    .skills-img {
+        width: 80%; /* Make images larger on mobile so they are visible */
+    }
+
+    .title-text {
+        padding: 20px;
+    }
+
+    .col-lg-6 {
+        width: 100%; /* Ensure the bio text takes up full width */
+    }
+}
